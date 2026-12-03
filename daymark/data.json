@@ -494,9 +494,27 @@
           "values": {
             "value": 146.1
           }
+        },
+        {
+          "date": "2026-11-30",
+          "values": {
+            "value": 146.9
+          }
+        },
+        {
+          "date": "2026-12-01",
+          "values": {
+            "value": 145.1
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "values": {
+            "value": 144.5
+          }
         }
       ],
-      "lastSyncedOn": "2026-11-30"
+      "lastSyncedOn": "2026-12-03"
     },
     {
       "id": "steps",
@@ -734,11 +752,17 @@
         {
           "date": "2026-12-01",
           "values": {
-            "value": 5110
+            "value": 5234
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "values": {
+            "value": 6425
           }
         }
       ],
-      "lastSyncedOn": "2026-12-02"
+      "lastSyncedOn": "2026-12-03"
     },
     {
       "id": "distance",
@@ -976,11 +1000,17 @@
         {
           "date": "2026-12-01",
           "values": {
-            "value": 2.4755428298735382
+            "value": 2.5258738964447627
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "values": {
+            "value": 2.814811500835123
           }
         }
       ],
-      "lastSyncedOn": "2026-12-02"
+      "lastSyncedOn": "2026-12-03"
     },
     {
       "id": "active_energy",
@@ -1218,11 +1248,17 @@
         {
           "date": "2026-12-01",
           "values": {
+            "value": 183
+          }
+        },
+        {
+          "date": "2026-12-02",
+          "values": {
             "value": 176
           }
         }
       ],
-      "lastSyncedOn": "2026-12-02"
+      "lastSyncedOn": "2026-12-03"
     },
     {
       "id": "blood_pressure",
@@ -2112,7 +2148,7 @@
         {
           "date": "2026-12-01",
           "values": {
-            "value": 10.0
+            "value": 10
           },
           "recordId": "0e303494-f090-392e-5608-df272d4f124e"
         },
@@ -4166,43 +4202,43 @@
         {
           "date": "2026-11-26",
           "values": {
-            "value": 83.0
+            "value": 83
           }
         },
         {
           "date": "2026-11-27",
           "values": {
-            "value": 75.0
+            "value": 75
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 51.0
+            "value": 51
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 41.0
+            "value": 41
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 58.0
+            "value": 58
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 53.0
+            "value": 53
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 65.0
+            "value": 65
           }
         }
       ],
@@ -4366,43 +4402,43 @@
         {
           "date": "2026-11-26",
           "values": {
-            "value": 1133.0
+            "value": 1133
           }
         },
         {
           "date": "2026-11-27",
           "values": {
-            "value": 1003.0
+            "value": 1003
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 916.0
+            "value": 916
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 873.0
+            "value": 873
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 1009.0
+            "value": 1009
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 1044.0
+            "value": 1044
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 1110.0
+            "value": 1110
           }
         }
       ],
@@ -4572,25 +4608,25 @@
         {
           "date": "2026-11-27",
           "values": {
-            "value": -10.0
+            "value": -10
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": -10.0
+            "value": -10
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": -10.0
+            "value": -10
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": -10.0
+            "value": -10
           }
         },
         {
@@ -4766,43 +4802,43 @@
         {
           "date": "2026-11-26",
           "values": {
-            "value": 3.0
+            "value": 3
           }
         },
         {
           "date": "2026-11-27",
           "values": {
-            "value": 1.0
+            "value": 1
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 2.0
+            "value": 2
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 2.0
+            "value": 2
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 2.0
+            "value": 2
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 2.0
+            "value": 2
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 4.0
+            "value": 4
           }
         }
       ],
