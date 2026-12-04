@@ -2166,7 +2166,7 @@
         {
           "date": "2026-12-01",
           "values": {
-            "value": 10
+            "value": 10.0
           },
           "recordId": "0e303494-f090-392e-5608-df272d4f124e"
         },
@@ -2218,9 +2218,72 @@
             "value": 15.1
           },
           "recordId": "0e305410-8090-3048-391e-d499ecd6806f"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 21.1
+          },
+          "recordId": "0e306648-8090-38b4-d60a-54404d58b59c"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 67.6
+          },
+          "recordId": "0e3066ec-4c99-5eab-e1a3-e15a705c5ccc"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 54.2
+          },
+          "recordId": "0e306711-5090-27b1-4267-3c7f440fb26a"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 36.2
+          },
+          "recordId": "0e3072dd-8090-152c-2614-ec38a669513b"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 14.2
+          },
+          "recordId": "0e307485-e090-3190-446a-fb5659f1855d"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 11.1
+          },
+          "recordId": "0e308645-8090-25a0-0040-18f0677734cd"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 21.6
+          },
+          "recordId": "0e308689-d090-2e65-de63-6114d81205dc"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 67.4
+          },
+          "recordId": "0e308724-f994-97c0-963b-47a172a81548"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 57.8
+          },
+          "recordId": "0e30873c-b090-052e-2160-3a7d9035f6a2"
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Recorded Polar training sessions. The chart sums their durations by calendar day; the table preserves individual sessions."
     },
     {
@@ -3164,9 +3227,81 @@
             "maximum": 135
           },
           "recordId": "0e305410-8090-3048-391e-d499ecd6806f"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "average": 149,
+            "maximum": 209
+          },
+          "recordId": "0e306648-8090-38b4-d60a-54404d58b59c"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "average": 129,
+            "maximum": 150
+          },
+          "recordId": "0e3066ec-4c99-5eab-e1a3-e15a705c5ccc"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "average": 131,
+            "maximum": 147
+          },
+          "recordId": "0e306711-5090-27b1-4267-3c7f440fb26a"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "average": 172,
+            "maximum": 209
+          },
+          "recordId": "0e3072dd-8090-152c-2614-ec38a669513b"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "average": 144,
+            "maximum": 189
+          },
+          "recordId": "0e307485-e090-3190-446a-fb5659f1855d"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "average": 119,
+            "maximum": 148
+          },
+          "recordId": "0e308645-8090-25a0-0040-18f0677734cd"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "average": 108,
+            "maximum": 153
+          },
+          "recordId": "0e308689-d090-2e65-de63-6114d81205dc"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "average": 130,
+            "maximum": 147
+          },
+          "recordId": "0e308724-f994-97c0-963b-47a172a81548"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "average": 131,
+            "maximum": 164
+          },
+          "recordId": "0e30873c-b090-052e-2160-3a7d9035f6a2"
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Reported workout mean and maximum heart rates. Daily display uses duration-weighted session averages and the highest recorded peak; individual workouts remain inspectable."
     },
     {
@@ -3989,9 +4124,72 @@
             "value": 103
           },
           "recordId": "0e305410-8090-3048-391e-d499ecd6806f"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 206
+          },
+          "recordId": "0e306648-8090-38b4-d60a-54404d58b59c"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 533
+          },
+          "recordId": "0e3066ec-4c99-5eab-e1a3-e15a705c5ccc"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 467
+          },
+          "recordId": "0e306711-5090-27b1-4267-3c7f440fb26a"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 412
+          },
+          "recordId": "0e3072dd-8090-152c-2614-ec38a669513b"
+        },
+        {
+          "date": "2026-12-03",
+          "values": {
+            "value": 127
+          },
+          "recordId": "0e307485-e090-3190-446a-fb5659f1855d"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 77
+          },
+          "recordId": "0e308645-8090-25a0-0040-18f0677734cd"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 138
+          },
+          "recordId": "0e308689-d090-2e65-de63-6114d81205dc"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 554
+          },
+          "recordId": "0e308724-f994-97c0-963b-47a172a81548"
+        },
+        {
+          "date": "2026-12-04",
+          "values": {
+            "value": 480
+          },
+          "recordId": "0e30873c-b090-052e-2160-3a7d9035f6a2"
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar's model-estimated workout energy expenditure. Daily bars add only recorded sessions and should not be interpreted as measured metabolic expenditure."
     },
     {
@@ -4060,7 +4258,7 @@
           "recordId": "0e2ed081-c396-bab8-b396-dbb9a010de98"
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar session-distance field. Currently only zero readings were returned, so the metric is hidden from the main explorer but preserved in source JSON."
     },
     {
@@ -4226,41 +4424,41 @@
         {
           "date": "2026-11-27",
           "values": {
-            "value": 75
+            "value": 75.0
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 51
+            "value": 51.0
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 41
+            "value": 41.0
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 58
+            "value": 58.0
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 53
+            "value": 53.0
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 65
+            "value": 65.0
           }
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar's nightly root mean square of successive differences (RMSSD), in milliseconds. Most useful relative to the person's own trend, not as a standalone health grade."
     },
     {
@@ -4426,41 +4624,41 @@
         {
           "date": "2026-11-27",
           "values": {
-            "value": 1003
+            "value": 1003.0
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 916
+            "value": 916.0
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 873
+            "value": 873.0
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 1009
+            "value": 1009.0
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 1044
+            "value": 1044.0
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 1110
+            "value": 1110.0
           }
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar's mean nighttime R–R interval in milliseconds, a device-derived measure of the time between successive heartbeats."
     },
     {
@@ -4626,25 +4824,25 @@
         {
           "date": "2026-11-27",
           "values": {
-            "value": -10
+            "value": -10.0
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": -10
+            "value": -10.0
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": -10
+            "value": -10.0
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": -10
+            "value": -10.0
           }
         },
         {
@@ -4660,7 +4858,7 @@
           }
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar's relative autonomic nervous system status, compared with an individual baseline. This is a proprietary device score, not a clinical assessment."
     },
     {
@@ -4826,41 +5024,41 @@
         {
           "date": "2026-11-27",
           "values": {
-            "value": 1
+            "value": 1.0
           }
         },
         {
           "date": "2026-11-28",
           "values": {
-            "value": 2
+            "value": 2.0
           }
         },
         {
           "date": "2026-11-29",
           "values": {
-            "value": 2
+            "value": 2.0
           }
         },
         {
           "date": "2026-11-30",
           "values": {
-            "value": 2
+            "value": 2.0
           }
         },
         {
           "date": "2026-12-01",
           "values": {
-            "value": 2
+            "value": 2.0
           }
         },
         {
           "date": "2026-12-02",
           "values": {
-            "value": 4
+            "value": 4.0
           }
         }
       ],
-      "lastSyncedOn": "2026-12-03",
+      "lastSyncedOn": "2026-12-04",
       "description": "Polar's ordinal Nightly Recharge recovery indicator. Interpret categories and changes in context rather than as a medical diagnosis."
     }
   ],
