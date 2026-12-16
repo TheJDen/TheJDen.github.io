@@ -584,9 +584,15 @@
           "values": {
             "value": 140.1
           }
+        },
+        {
+          "date": "2026-12-16",
+          "values": {
+            "value": 138.9
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-15"
+      "lastSyncedOn": "2026-12-16"
     },
     {
       "id": "steps",
@@ -5226,19 +5232,19 @@
         {
           "date": "2026-12-08",
           "values": {
-            "value": 71.0
+            "value": 71
           }
         },
         {
           "date": "2026-12-09",
           "values": {
-            "value": 95.0
+            "value": 95
           }
         },
         {
           "date": "2026-12-10",
           "values": {
-            "value": 91.0
+            "value": 91
           }
         }
       ],
@@ -5450,19 +5456,19 @@
         {
           "date": "2026-12-08",
           "values": {
-            "value": 1103.0
+            "value": 1103
           }
         },
         {
           "date": "2026-12-09",
           "values": {
-            "value": 1226.0
+            "value": 1226
           }
         },
         {
           "date": "2026-12-10",
           "values": {
-            "value": 1252.0
+            "value": 1252
           }
         }
       ],
@@ -5898,19 +5904,19 @@
         {
           "date": "2026-12-08",
           "values": {
-            "value": 5.0
+            "value": 5
           }
         },
         {
           "date": "2026-12-09",
           "values": {
-            "value": 6.0
+            "value": 6
           }
         },
         {
           "date": "2026-12-10",
           "values": {
-            "value": 5.0
+            "value": 5
           }
         }
       ],
