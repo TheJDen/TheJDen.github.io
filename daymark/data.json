@@ -922,9 +922,15 @@
           "values": {
             "value": 13712
           }
+        },
+        {
+          "date": "2026-12-16",
+          "values": {
+            "value": 15904
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-16"
+      "lastSyncedOn": "2026-12-17"
     },
     {
       "id": "distance",
@@ -1248,9 +1254,15 @@
           "values": {
             "value": 4.696944842122007
           }
+        },
+        {
+          "date": "2026-12-16",
+          "values": {
+            "value": 6.282062753519447
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-16"
+      "lastSyncedOn": "2026-12-17"
     },
     {
       "id": "active_energy",
@@ -1574,9 +1586,15 @@
           "values": {
             "value": 319
           }
+        },
+        {
+          "date": "2026-12-16",
+          "values": {
+            "value": 404
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-16"
+      "lastSyncedOn": "2026-12-17"
     },
     {
       "id": "blood_pressure",
@@ -5290,13 +5308,13 @@
         {
           "date": "2026-12-10",
           "values": {
-            "value": 91.0
+            "value": 91
           }
         },
         {
           "date": "2026-12-16",
           "values": {
-            "value": 107.0
+            "value": 107
           }
         }
       ],
@@ -5520,13 +5538,13 @@
         {
           "date": "2026-12-10",
           "values": {
-            "value": 1252.0
+            "value": 1252
           }
         },
         {
           "date": "2026-12-16",
           "values": {
-            "value": 1393.0
+            "value": 1393
           }
         }
       ],
@@ -5756,7 +5774,7 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 10.0
+            "value": 10
           }
         }
       ],
@@ -5980,13 +5998,13 @@
         {
           "date": "2026-12-10",
           "values": {
-            "value": 5.0
+            "value": 5
           }
         },
         {
           "date": "2026-12-16",
           "values": {
-            "value": 3.0
+            "value": 3
           }
         }
       ],
