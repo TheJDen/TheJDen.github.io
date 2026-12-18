@@ -596,9 +596,15 @@
           "values": {
             "value": 138
           }
+        },
+        {
+          "date": "2026-12-18",
+          "values": {
+            "value": 137.7
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-17"
+      "lastSyncedOn": "2026-12-18"
     },
     {
       "id": "steps",
