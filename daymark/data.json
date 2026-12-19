@@ -940,9 +940,15 @@
           "values": {
             "value": 7543
           }
+        },
+        {
+          "date": "2026-12-18",
+          "values": {
+            "value": 13832
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-18"
+      "lastSyncedOn": "2026-12-19"
     },
     {
       "id": "distance",
@@ -1278,9 +1284,15 @@
           "values": {
             "value": 3.3709387178875367
           }
+        },
+        {
+          "date": "2026-12-18",
+          "values": {
+            "value": 5.900540841485723
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-18"
+      "lastSyncedOn": "2026-12-19"
     },
     {
       "id": "active_energy",
@@ -1616,9 +1628,15 @@
           "values": {
             "value": 224
           }
+        },
+        {
+          "date": "2026-12-18",
+          "values": {
+            "value": 394
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-18"
+      "lastSyncedOn": "2026-12-19"
     },
     {
       "id": "blood_pressure",
@@ -2788,7 +2806,7 @@
         {
           "date": "2026-12-18",
           "values": {
-            "value": 100.0
+            "value": 100
           },
           "recordId": "0e324996-ab94-3664-a532-7e9565cbdb3a"
         }
@@ -5367,13 +5385,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 107.0
+            "value": 107
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 94.0
+            "value": 94
           }
         }
       ],
@@ -5603,13 +5621,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 1393.0
+            "value": 1393
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 1237.0
+            "value": 1237
           }
         }
       ],
@@ -5839,7 +5857,7 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 10.0
+            "value": 10
           }
         },
         {
@@ -6075,13 +6093,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 3.0
+            "value": 3
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 5.0
+            "value": 5
           }
         }
       ],
