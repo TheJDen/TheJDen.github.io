@@ -980,11 +980,17 @@
         {
           "date": "2026-12-20",
           "values": {
-            "value": 5905
+            "value": 15342
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "values": {
+            "value": 6355
           }
         }
       ],
-      "lastSyncedOn": "2026-12-21"
+      "lastSyncedOn": "2026-12-22"
     },
     {
       "id": "distance",
@@ -1336,11 +1342,17 @@
         {
           "date": "2026-12-20",
           "values": {
-            "value": 2.5165533285612023
+            "value": 6.4560466873459
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "values": {
+            "value": 2.5240097828680503
           }
         }
       ],
-      "lastSyncedOn": "2026-12-21"
+      "lastSyncedOn": "2026-12-22"
     },
     {
       "id": "active_energy",
@@ -1692,11 +1704,17 @@
         {
           "date": "2026-12-20",
           "values": {
-            "value": 179
+            "value": 416
+          }
+        },
+        {
+          "date": "2026-12-21",
+          "values": {
+            "value": 164
           }
         }
       ],
-      "lastSyncedOn": "2026-12-21"
+      "lastSyncedOn": "2026-12-22"
     },
     {
       "id": "blood_pressure",
@@ -2866,7 +2884,7 @@
         {
           "date": "2026-12-18",
           "values": {
-            "value": 100.0
+            "value": 100
           },
           "recordId": "0e324996-ab94-3664-a532-7e9565cbdb3a"
         },
@@ -2880,7 +2898,7 @@
         {
           "date": "2026-12-21",
           "values": {
-            "value": 100.0
+            "value": 100
           },
           "recordId": "0e32b278-0090-16e7-c743-f60d9f22f903"
         }
@@ -5474,13 +5492,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 107.0
+            "value": 107
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 94.0
+            "value": 94
           }
         }
       ],
@@ -5710,13 +5728,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 1393.0
+            "value": 1393
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 1237.0
+            "value": 1237
           }
         }
       ],
@@ -5946,7 +5964,7 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 10.0
+            "value": 10
           }
         },
         {
@@ -6182,13 +6200,13 @@
         {
           "date": "2026-12-16",
           "values": {
-            "value": 3.0
+            "value": 3
           }
         },
         {
           "date": "2026-12-17",
           "values": {
-            "value": 5.0
+            "value": 5
           }
         }
       ],
