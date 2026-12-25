@@ -1,6 +1,6 @@
 {
   "schema": "open-daymark/1",
-  "updatedOn": "2026-12-24",
+  "updatedOn": "2026-12-25",
   "timezone": "America/Los_Angeles",
   "policy": {
     "interpolation": "forbidden",
@@ -1012,9 +1012,15 @@
           "values": {
             "value": 13154
           }
+        },
+        {
+          "date": "2026-12-24",
+          "values": {
+            "value": 9038
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-24"
+      "lastSyncedOn": "2026-12-25"
     },
     {
       "id": "distance",
@@ -1360,35 +1366,41 @@
         {
           "date": "2026-12-19",
           "values": {
-            "value": 4.308587846973674
+            "value": 4.308588
           }
         },
         {
           "date": "2026-12-20",
           "values": {
-            "value": 6.4560466873459
+            "value": 6.456047
           }
         },
         {
           "date": "2026-12-21",
           "values": {
-            "value": 2.5240097828680503
+            "value": 2.52401
           }
         },
         {
           "date": "2026-12-22",
           "values": {
-            "value": 6.600204803944961
+            "value": 6.600205
           }
         },
         {
           "date": "2026-12-23",
           "values": {
-            "value": 5.6519923645907895
+            "value": 5.651992
+          }
+        },
+        {
+          "date": "2026-12-24",
+          "values": {
+            "value": 3.814598
           }
         }
       ],
-      "lastSyncedOn": "2026-12-24"
+      "lastSyncedOn": "2026-12-25"
     },
     {
       "id": "active_energy",
@@ -1760,9 +1772,15 @@
           "values": {
             "value": 362
           }
+        },
+        {
+          "date": "2026-12-24",
+          "values": {
+            "value": 259
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-24"
+      "lastSyncedOn": "2026-12-25"
     },
     {
       "id": "blood_pressure",
