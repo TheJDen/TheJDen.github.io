@@ -1,6 +1,6 @@
 {
   "schema": "open-daymark/1",
-  "updatedOn": "2026-12-29",
+  "updatedOn": "2026-12-30",
   "timezone": "America/Los_Angeles",
   "policy": {
     "interpolation": "forbidden",
@@ -1054,9 +1054,15 @@
           "values": {
             "value": 8721
           }
+        },
+        {
+          "date": "2026-12-29",
+          "values": {
+            "value": 2472
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-29"
+      "lastSyncedOn": "2026-12-30"
     },
     {
       "id": "distance",
@@ -1458,9 +1464,15 @@
           "values": {
             "value": 3.2311301996341366
           }
+        },
+        {
+          "date": "2026-12-29",
+          "values": {
+            "value": 1.0202914976537023
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-29"
+      "lastSyncedOn": "2026-12-30"
     },
     {
       "id": "active_energy",
@@ -1862,9 +1874,15 @@
           "values": {
             "value": 222
           }
+        },
+        {
+          "date": "2026-12-29",
+          "values": {
+            "value": 56
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-29"
+      "lastSyncedOn": "2026-12-30"
     },
     {
       "id": "blood_pressure",
