@@ -1084,9 +1084,21 @@
           "values": {
             "value": 9697
           }
+        },
+        {
+          "date": "2026-12-31",
+          "values": {
+            "value": 7438
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "values": {
+            "value": 15792
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-31"
+      "lastSyncedOn": "2027-01-02"
     },
     {
       "id": "distance",
@@ -1500,9 +1512,21 @@
           "values": {
             "value": 4.296781794321165
           }
+        },
+        {
+          "date": "2026-12-31",
+          "values": {
+            "value": 3.436182693072457
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "values": {
+            "value": 9.060834725204804
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-31"
+      "lastSyncedOn": "2027-01-02"
     },
     {
       "id": "active_energy",
@@ -1916,9 +1940,21 @@
           "values": {
             "value": 278
           }
+        },
+        {
+          "date": "2026-12-31",
+          "values": {
+            "value": 238
+          }
+        },
+        {
+          "date": "2027-01-01",
+          "values": {
+            "value": 660
+          }
         }
       ],
-      "lastSyncedOn": "2026-12-31"
+      "lastSyncedOn": "2027-01-02"
     },
     {
       "id": "blood_pressure",
